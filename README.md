@@ -69,6 +69,7 @@ Amazing resources for crazy sysadmins && Drupal lovers
 * [zenith](https://github.com/bvaisvil/zenith) - Terminal graphical metrics for your *nix system written in Rust
 * [nala](https://packages.debian.org/search?keywords=nala) - Commandline frontend for the APT package manager
 * [mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resource usage, and read-only SQLite browsing.
+* [compose-check](https://github.com/motsell/compose-check) - Offline MIT Node.js (>=22) ESM (.mjs) CLI preflight linter comparing normalized `docker compose config --format json` snapshots for volume, host-path, and dependency cues (exits 1 only on important; not a vulnerability scanner).
 
 ## DeepWeb
 
