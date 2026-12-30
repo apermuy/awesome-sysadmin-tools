@@ -67,6 +67,7 @@ Amazing resources for crazy sysadmins && Drupal lovers
 * [jailkit](https://olivier.sessink.nl/jailkit/) -  A set of utilities to enhance the possibilities of chroot jails.
 * [zenith](https://github.com/bvaisvil/zenith) - Terminal graphical metrics for your *nix system written in Rust
 * [nala](https://packages.debian.org/search?keywords=nala) - Commandline frontend for the APT package manager
+* [mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resource usage, and read-only SQLite browsing.
 
 ## DeepWeb
 
