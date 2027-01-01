@@ -54,7 +54,7 @@ Amazing resources for crazy sysadmins && Drupal lovers
 * [sysv-rc-conf](http://sysv-rc-conf.sourceforge.net/) - Easy to use interface for managing /etc/rc{runlevel}.d/ symlink
 * [mmv](http://ss64.com/bash/mmv.html) - Mass Move and rename - Move, copy, append or link Multiple files using wildcard patterns - Thanks to [Mario Barcala](https://twitter.com/mario_barcala)
 * [terminator](https://packages.debian.org/es/sid/terminator) - A little project to produce an efficient way of filling a large area of screen space with terminals.
-* [gpgdir](http://manpages.ubuntu.com/manpages/utopic/man1/gpgdir.1.html) - Recursive directory encryption with GnuPG
+* [gpgdir](https://manpages.ubuntu.com/manpages/noble/man1/gpgdir.1.html) - Recursive directory encryption with GnuPG
 * [fzf](https://github.com/junegunn/fzf) - An interactive Unix filter for command-line that can be used with any list; files, command history, processes, hostnames, bookmarks, git commits, etc.
 * [dutree](https://github.com/nachoparker/dutree) - a tool to analyze file system usage written in Rust
 * [gdu](https://github.com/dundee/gdu) - Pretty fast disk usage analyzer written in Go.
